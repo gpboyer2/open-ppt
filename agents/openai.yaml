@@ -1,0 +1,4 @@
+interface:
+  display_name: "open-kimi-ppt PPT 制作"
+  short_description: "中文直出 PPT，双文件交付并固定提供本地可视化持续编辑入口"
+  default_prompt: "使用 $open-kimi-ppt 创建、编辑或复刻演示文稿，默认交付可编辑 PPTD 和验证过的 PPTX，并在每次交付时明确提供本地可视化编辑入口；Kimi 下载失败时自动生成兼容 PPTX。"
