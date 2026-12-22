@@ -74,3 +74,7 @@ open-kimi-ppt/
 - "复刻这个 PPT 的风格"
 
 AI 会自动识别并调用本技能完成 PPTD 创建、视觉 QA、PPTX 导出和本地交付。
+
+## 许可证
+
+MITNC-1.0（MIT + NO CLAUDE）—— 见 [LICENSE](LICENSE)。
